@@ -1,0 +1,23 @@
+<html><head><title>Guía Interactiva: Configuración Electrónica</title><style>
+body { font-family: Arial, sans-serif; margin: 40px; background-color: #f9f9f9; color: #333; }
+.section { margin-bottom: 60px; padding: 20px; border-radius: 10px; background-color: #ffffff; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+h2 { color: #005a9c; }
+.nav { position: fixed; bottom: 20px; right: 20px; }
+button { padding: 10px 20px; margin: 5px; font-size: 16px; border: none; border-radius: 5px; background-color: #005a9c; color: white; cursor: pointer; }
+button:hover { background-color: #003f6b; }
+</style></head><body><script>
+let current = 0;
+const sections = document.querySelectorAll('.section');
+function showSection(index) {
+  sections.forEach((s, i) => s.style.display = i === index ? 'block' : 'none');
+}
+function nextSection() {
+  if (current < sections.length - 1) current++;
+  showSection(current);
+}
+function prevSection() {
+  if (current > 0) current--;
+  showSection(current);
+}
+window.onload = () => showSection(current);
+</script><div class="nav"><button onclick="prevSection()" string="⟵ Anterior"></button><button onclick="nextSection()" string="Siguiente ⟶"></button></div><div class="section"><h2>Guía Interactiva: Configuración Electrónica</h2><h2>Explora cómo la estructura electrónica determina las propiedades de la materia</h2></div><div class="section"><h2>Principios de Configuración Electrónica</h2><h2>🔹 Principio de Aufbau: los electrones ocupan primero los orbitales de menor energía.</h2><p>🔹 Principio de Exclusión de Pauli: cada orbital puede contener hasta 2 electrones con espines opuestos.</p><p>🔹 Regla de Hund: los electrones se distribuyen individualmente en orbitales de igual energía antes de aparearse.</p></div><div class="section"><h2>Orden de Llenado de Orbitales</h2><h2>Utiliza la siguiente secuencia para asignar electrones:</h2><p></p><p>1s → 2s → 2p → 3s → 3p → 4s → 3d → 4p → 5s → 4d → 5p → 6s → 4f → 5d → 6p → 7s → 5f → 6d → 7p</p><p></p><p>💡 Consejo: usa la 'diagonal de Madelung' para recordar el orden de llenado.</p></div><div class="section"><h2>Ejemplos de Configuraciones Electrónicas</h2><h2>🔸 Oxígeno (Z = 8): 1s² 2s² 2p⁴</h2><p>🔸 Calcio (Z = 20): [Ar] 4s²</p><p>🔸 Cobre (Z = 29): [Ar] 3d¹⁰ 4s¹ (excepción por estabilidad del subnivel d lleno)</p></div><div class="section"><h2>Estructura Electrónica ↔ Propiedades de la Materia</h2><h2>🔹 Conductividad: presencia de electrones libres en orbitales s o d.</h2><p>🔹 Estado físico: depende de masa atómica, tipo de enlace y fuerzas intermoleculares.</p><p>🔹 Reactividad: determinada por la cantidad de electrones en el nivel más externo (valencia).</p></div><div class="section"><h2>Instrucciones para Navegación Interactiva</h2><h2>➡ Usa las flechas del teclado o haz clic para avanzar entre secciones.</h2><p>➡ Discute cada principio con tu grupo y aplica los ejemplos en los problemas de la actividad.</p><p>➡ Puedes editar esta presentación para agregar tus propios ejemplos y anotaciones.</p></div></body></html>
